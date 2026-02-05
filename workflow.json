@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "knowledge_search_agent",
+      "type": "Agent",
+      "label": "Knowledge Search Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6984674e61c888df27ca7250",
+      "agent_name": "Knowledge Search Agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Search Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "knowledge_search_agent"
+    },
+    {
+      "source": "knowledge_search_agent",
+      "target": "output_node"
+    }
+  ],
+  "workflow_metadata": {
+    "name": "KnowledgeSearch AI",
+    "description": "Single agent workflow for searching PDF documents using semantic search",
+    "workflow_type": "single_agent",
+    "created_at": "2026-02-05T00:00:00Z"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "workflow_name": "KnowledgeSearch AI",
+  "workflow_type": "single_agent",
+  "created_at": "2026-02-05T00:00:00Z",
+  "agents": [
+    {
+      "agent_id": "6984674e61c888df27ca7250",
+      "agent_name": "Knowledge Search Agent",
+      "agent_type": "single",
+      "node_id": "knowledge_search_agent",
+      "has_knowledge_base": true,
+      "rag_id": "698467373baf38c4fa584a9b",
+      "rag_name": "pdfdocumentskb3fg0",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "features": [
+        "KNOWLEDGE_BASE",
+        "MEMORY"
+      ]
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698467373baf38c4fa584a9b",
+      "rag_name": "pdfdocumentskb3fg0",
+      "collection_name": "pdfdocumentskb3fg0",
+      "name": "pdf_documents_kb",
+      "description": "Knowledge base for storing and retrieving PDF documents using semantic search",
+      "linked_agents": ["6984674e61c888df27ca7250"]
+    }
+  ],
+  "status": "complete"
+}

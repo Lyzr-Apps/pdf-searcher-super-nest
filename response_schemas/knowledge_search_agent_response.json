@@ -1,0 +1,53 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6984674e61c888df27ca7250",
+  "agent_purpose": "document_search",
+  "description": "Response schema for Knowledge Search Agent with answer, citations, confidence level, and related topics",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "citations": [
+        "any"
+      ],
+      "confidence": "string",
+      "related_topics": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "The specific methodology used in the study is not available in the knowledge base provided.",
+      "citations": [],
+      "confidence": "low",
+      "related_topics": []
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2023-11-02T09:15:27Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-05T09:49:26.616399",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "The specific methodology used in the study is not available in the knowledge base provided.",
+      "citations": [],
+      "confidence": "low",
+      "related_topics": []
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2023-11-02T09:15:27Z"
+    }
+  },
+  "test_passed": true
+}
